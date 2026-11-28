@@ -1,0 +1,4 @@
+interface:
+  display_name: "Systematic Debugging"
+  short_description: "Trace failures and verify focused root-cause fixes"
+  default_prompt: "Use $abi-debugging to help with this task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend Engineering"
+  short_description: "Build practical APIs and reliable backend services"
+  default_prompt: "Use $abi-backend-engineering to help with this task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Native n8n Workflows"
+  short_description: "Build readable workflows using native n8n nodes"
+  default_prompt: "Use $abi-n8n-native to help with this task."
