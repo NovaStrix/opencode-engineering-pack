@@ -1,6 +1,8 @@
-# OpenCode Engineering Pack
+# n8n Native Workflow Skills
 
-Four portable AI skills for OpenCode, including DeepSeek with tool calling and an existing n8n MCP connection.
+An AI skill for designing, building, and debugging n8n workflows with native nodes and clear canvas logic. Built for OpenCode, including DeepSeek with tool calling, and your existing n8n MCP connection.
+
+The main skill, `abi-n8n-native`, guides node selection, branching, data mapping, error handling, and verification. Three optional supporting skills add backend engineering, debugging, and code review guidance.
 
 The main rule: build actual n8n canvas workflows. Prefer native integrations, visible branches, and native transformations. A Code node needs a focused purpose and a clear reason native nodes are insufficient. Backend guidance must preserve that preference.
 
@@ -11,16 +13,16 @@ Requires Node.js and npm compatible with the current [skills CLI](https://github
 Preview the available skills:
 
 ```sh
-npx skills add NovaStrix/opencode-engineering-pack --list
+npx skills add NovaStrix/n8n-native-skills --list
 ```
 
-Install all four for OpenCode across projects:
+Install the n8n skill for OpenCode across projects:
 
 ```sh
-npx skills add NovaStrix/opencode-engineering-pack -g -a opencode --skill '*'
+npx skills add NovaStrix/n8n-native-skills -g -a opencode --skill abi-n8n-native
 ```
 
-For a project-only installation, run the command inside that project and omit `-g`. To install only the n8n skill, replace `--skill '*'` with `--skill abi-n8n-native`.
+For a project-only installation, run the command inside that project and omit `-g`. To include all three supporting skills, replace `--skill abi-n8n-native` with `--skill '*'`.
 
 Review the CLI's installation plan, especially if the same skill names are already installed. Use this method or the Python installer, rather than maintaining duplicate installations under different paths.
 
@@ -31,6 +33,8 @@ Start a fresh OpenCode session and say:
 > Load abi-n8n-native using the skill tool. Use my existing n8n MCP to build native canvas workflows. Keep branching and integrations visible, and explain any Code-node exception. First inspect the available MCP capabilities.
 
 Versions supporting explicit skill mentions also accept `@abi-n8n-native`. Confirm that OpenCode actually loads the skill; naming it in prose alone does not prove it was loaded. The skill supplies instructions; your existing MCP supplies the n8n tools.
+
+## Main and supporting skills
 
 | Skill | Purpose |
 | --- | --- |
@@ -57,11 +61,11 @@ Review local modifications before updating. GitHub changes do not automatically 
 
 ## Alternative installation
 
-Clone the repository and run the included standard-library Python installer:
+To install the n8n skill together with all three supporting skills, clone the repository and run the included standard-library Python installer:
 
 ```sh
-gh repo clone NovaStrix/opencode-engineering-pack
-cd opencode-engineering-pack
+gh repo clone NovaStrix/n8n-native-skills
+cd n8n-native-skills
 python3 install.py --global --dry-run
 python3 install.py --global
 ```

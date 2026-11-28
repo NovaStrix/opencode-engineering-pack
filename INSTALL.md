@@ -1,4 +1,4 @@
-# OpenCode Engineering Pack
+# n8n Native Workflow Skills
 
 Four portable skills for OpenCode with DeepSeek or another tool-capable model. Native n8n canvas workflows are the primary design preference. No MCP server, plugin hook, API key, model configuration, or third-party Python dependency is included or required to install the pack.
 
