@@ -6,7 +6,7 @@ The main rule: build actual n8n canvas workflows. Prefer native integrations, vi
 
 ## Install from GitHub
 
-Requires Node.js and npm compatible with the current [skills CLI](https://github.com/vercel-labs/skills). For this private repository, authenticate Git or GitHub CLI as an account with repository access first (`gh auth login` if needed).
+Requires Node.js and npm compatible with the current [skills CLI](https://github.com/vercel-labs/skills). This repository is public; downloading its skills does not require GitHub authentication.
 
 Preview the available skills:
 
