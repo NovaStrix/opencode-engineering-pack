@@ -12,6 +12,7 @@ Build an actual n8n workflow: keep decisions, integrations, transformations, and
 - Use IF/Switch for branching; Edit Fields for named mappings/normalization; Filter, Sort, Aggregate, Split Out, Remove Duplicates, and Merge for suitable transformations. Verify installed names and operations.
 - Use short expressions for field mapping and simple arithmetic. Do not conceal a program in an IIFE, multiline expression, or templated string.
 - Use HTTP Request when a native integration cannot express the operation; use credentials rather than headers containing secrets.
+- If no installed node covers the operation, a verified community node is acceptable when it is genuinely the right fit. Say what it does and that the workflow cannot run until it is installed; get the user's agreement, then install it. Never build around an uninstalled community node silently.
 - Use Loop Over Items for deliberate batching/sequencing or node exceptions, not automatically for every list. Most nodes already iterate.
 - Extract reusable multi-step operations into sub-workflows with explicit input/output contracts.
 - Use a Code node only for a focused operation that available native nodes and short expressions cannot express clearly. Name its purpose, explain why native alternatives are insufficient, and document input/output shape and item cardinality. Keep branching, API orchestration, retries, and unrelated transformations out of it.
@@ -27,7 +28,7 @@ Read [native patterns](references/native-patterns.md) when choosing a graph or e
 4. Establish the trigger payload, required fields, success result, zero/one/many-item behavior, side effects, duplicate policy, and failure paths. Infer routine details; ask only for unresolved decisions that affect behavior or authorization.
 5. Describe the intended node sequence and branch purposes briefly. Proceed with authorized work without introducing an approval ceremony for every step.
 
-Read [MCP and data](references/mcp-and-data.md) for tool adapters, expressions, joins, and item lineage.
+Read [MCP and data](references/mcp-and-data.md) for tool adapters, expressions, joins, and item lineage. Follow the connected MCP server's own instructions as well, including its preference and artifact-choice rules.
 
 ## Build and verify
 
@@ -45,6 +46,6 @@ Read [reliability and runtime AI](references/reliability.md) for retrying writes
 
 Report what was built, the workflow ID/link or importable artifact, credential/resource setup still needed, and how to trigger it. State validation, fixture testing, integration testing, and activation separately. Explain each Code exception. Never claim live testing when only JSON or mock output was examined.
 
-Use the existing MCP connection. This skill does not install servers, grant permissions, create credentials, or make tools available. If disconnected, produce a clearly labeled unexecuted design/artifact with placeholders identified outside executable production configuration.
+Use the existing MCP connection. This skill does not install MCP servers, grant MCP permissions, or create credentials. Installing a community node is a separate, user-approved workflow step (see above), not something this skill does on its own. If disconnected, produce a clearly labeled unexecuted design/artifact with placeholders identified outside executable production configuration.
 
 For source context and version caveats, see [sources](references/sources.md).
